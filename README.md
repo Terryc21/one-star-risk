@@ -167,7 +167,8 @@ sits on top of what these *find*:
 |---|---|
 | [bug-echo](https://github.com/Terryc21/bug-echo) | After you fix a bug, finds and rates other instances of the same pattern. |
 | [bug-prospector](https://github.com/Terryc21/bug-prospector) | Mines for hidden bugs pattern-based auditors miss — logic errors, broken assumptions, state-machine gaps. |
-| [radar-suite](https://github.com/Terryc21/radar-suite) | Five audit skills in one install — a complete Swift/SwiftUI audit pipeline. |
+| [time-bomb](https://github.com/Terryc21/time-bomb) | Finds Swift code that passes every test and crashes weeks later on aged data. |
+| [ui-enhancer](https://github.com/Terryc21/ui-enhancer) | Screen-by-screen SwiftUI review, from a screenshot and the code behind it. |
 | [workflow-audit](https://github.com/Terryc21/workflow-audit) | Xcode SwiftUI workflow auditing — dead ends, broken promises, data wiring. |
 | [unforget](https://github.com/Terryc21/unforget) | Single source of truth for deferred work, so nothing punted gets lost. Pairs with one-star-risk's optional write-back. |
 | [skill-reviewer](https://github.com/Terryc21/skill-reviewer) | Candid reviews of Claude Code skills, with file:line citations and ranked actions. |
