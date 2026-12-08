@@ -1,6 +1,6 @@
 ---
 name: one-star-risk
-version: 0.1.0
+version: 0.1.1
 description: Re-score audit findings (a diff, a file, a TODO list, or another auditor's output) for App Store one-star-review risk. Assigns each finding a 🔴/🟡/🟢/⚪ band with a NAMED, overridable trigger, grounded in real competitor reviews when available. Use when asked to "scope for one-star risk", "which findings threaten my rating", "rank deferred work by review risk", "what would get me review-bombed", or before an App Store launch. A judgment LENS, not a detector — it does not find bugs, it scores findings you already have.
 license: Apache-2.0
 ---
@@ -20,7 +20,7 @@ a band you can't defend in one sentence is not a real band.
 ## What it does NOT do
 
 - It does **not** discover findings. Feed it findings (see Inputs). If you want discovery,
-  run an auditor first (Axiom, radar-suite, workflow-audit, a plain `git diff`, your TODO
+  run an auditor first (Axiom, time-bomb, ui-enhancer, workflow-audit, a plain `git diff`, your TODO
   list) and pipe its output here.
 - It does **not** change a finding's truth. A ⚪ stays ⚪; this lens only assigns *review-risk*.
 - It does **not** buy inflated scores with a paid data provider. Paid grounding deepens the
@@ -168,7 +168,7 @@ Accepted input forms (the skill adapts each into the shape above):
 - **A `git diff`** — each hunk/file becomes a candidate finding.
 - **A single file** — read it, derive findings from its TODO/FIXME/known-issue comments.
 - **A plain TODO / backlog list** — one finding per line/row.
-- **Another auditor's output** — Axiom, radar-suite, workflow-audit, or any tool whose
+- **Another auditor's output** — Axiom, time-bomb, ui-enhancer, workflow-audit, or any tool whose
   findings reduce to the shape above. This is the high-value use: *"of these 60 findings,
   which 3 threaten my rating?"*
 - **Inline in the prompt** — the user just describes the findings in chat.
