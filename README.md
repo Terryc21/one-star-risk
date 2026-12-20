@@ -177,7 +177,12 @@ sits on top of what these *find*:
 
 ## Author
 
-Terry Nyberg, [Coffee & Code LLC](https://stuffolio.app/). If one-star-risk talks you out of shipping a rating-killer — or out of wasting a cycle on an issue no user would ever notice — [a coffee](https://buymeacoffee.com/stuffolio) is appreciated. Issue reports about what worked or didn't are more useful.
+<a href="https://darkroastcoding.com/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/dark-roast-coding-logo-dark.png">
+  <img src=".github/assets/dark-roast-coding-logo-light.png" width="96" alt="Dark Roast Coding logo">
+</picture></a>
+
+Terry Nyberg, [Dark Roast Coding LLC](https://darkroastcoding.com/). If one-star-risk talks you out of shipping a rating-killer — or out of wasting a cycle on an issue no user would ever notice — [a coffee](https://buymeacoffee.com/stuffolio) is appreciated. Issue reports about what worked or didn't are more useful.
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/stuffolio)
 
